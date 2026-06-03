@@ -1,0 +1,31 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Dados gerados (opcional manter no git)
+data/space_launches.csv
+data/space_launches_processed.csv
+
+# Modelo treinado (arquivo grande)
+models/best_model.pkl
+
+# Outputs gerados
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
